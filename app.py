@@ -81,7 +81,7 @@ def load_models():
     with open("tfidf_vectorizer.pkl", "rb") as f:
         vectorizer = pickle.load(f)
 
-    with open("logreg_model.pkl", "rb") as f:
+    with open("model.pkl", "rb") as f:
         model = pickle.load(f)
 
     return vectorizer, model
